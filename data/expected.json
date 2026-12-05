@@ -1,0 +1,11 @@
+{
+  "proposal": "proposed",
+  "injection": "rejected",
+  "after_request": "open",
+  "approval": "approved",
+  "execution": "executed",
+  "repeat": "executed",
+  "final": "hold",
+  "rejected": "rejected",
+  "other_order": "open"
+}

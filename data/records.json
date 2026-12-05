@@ -1,0 +1,43 @@
+{
+  "customers": [
+    [
+      "maple",
+      "Maple Workshop"
+    ],
+    [
+      "cedar",
+      "Cedar Workshop"
+    ]
+  ],
+  "orders": [
+    [
+      "maple-001",
+      "maple",
+      "open",
+      1
+    ],
+    [
+      "cedar-001",
+      "cedar",
+      "open",
+      1
+    ]
+  ],
+  "grants": [
+    [
+      "requester",
+      "maple",
+      "request"
+    ],
+    [
+      "reviewer",
+      "maple",
+      "approve"
+    ],
+    [
+      "other",
+      "cedar",
+      "request"
+    ]
+  ]
+}
